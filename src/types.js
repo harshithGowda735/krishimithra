@@ -1,0 +1,9 @@
+// src/types.js
+export const AppView = {
+  LANDING: "LANDING",
+  LOGIN: "LOGIN",
+  DISEASE_SCANNER: "DISEASE_SCANNER",
+  VOICE_ASSISTANT: "VOICE_ASSISTANT",
+  WEATHER: "WEATHER",
+  OFFICER: "OFFICER",
+};
